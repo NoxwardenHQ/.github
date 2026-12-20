@@ -10,6 +10,17 @@ Noxwarden secures, deploys and certifies artificial intelligence for governments
 - **EU AI Act compliance** — all 113 articles, one by one ([more](https://noxwarden.com/eu-ai-act-compliance.html))
 - **AI assurance** — trust, with evidence ([more](https://noxwarden.com/ai-assurance.html))
 
+### Open source
+
+| Repository | What it is |
+|---|---|
+| [eu-ai-act-obligations](https://github.com/NoxwardenHQ/eu-ai-act-obligations) | The EU AI Act as open data, with an [obligations questionnaire](https://noxwardenhq.github.io/eu-ai-act-obligations/) |
+| [ai-act-templates](https://github.com/NoxwardenHQ/ai-act-templates) | Fill-in templates for AI Act, NIS2 and DORA documentation |
+| [llm-redteam-evidence](https://github.com/NoxwardenHQ/llm-redteam-evidence) | LLM red-team harness with evidence reports for Article 15 |
+| [agent-permission-lint](https://github.com/NoxwardenHQ/agent-permission-lint) | Linter for MCP and AI-agent tool configurations, with SARIF output |
+| [threat-watch](https://github.com/NoxwardenHQ/threat-watch) | Daily feed of exploited vulnerabilities and AI incidents |
+| [awesome-eu-ai-act](https://github.com/NoxwardenHQ/awesome-eu-ai-act) | Verified list of EU AI Act resources |
+
 **Contact** — hello@noxwarden.com · **Security reports** — security@noxwarden.com ([disclosure policy](https://noxwarden.com/security.html))
 
 [noxwarden.com](https://noxwarden.com) · [X](https://x.com/noxwardenHQ) · [Bluesky](https://bsky.app/profile/noxwarden.com) · [YouTube](https://www.youtube.com/@noxwarden)
